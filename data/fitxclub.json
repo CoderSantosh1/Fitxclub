@@ -1,0 +1,629 @@
+{
+  "FitXClub": {
+    "templateComponents": [
+      "template-1"
+    ],
+    "sections": {
+      "Brand": {
+        "variants": {
+          "FitXClubBrand1": {
+            "name": "FitXClub",
+            "nameFirst": "FitX",
+            "nameHighlight": "Club",
+            "tagline": "GYM · FITNESS · YOGA",
+            "logo": {
+              "src": "/images/logo-mark.svg",
+              "alt": "FitXClub home"
+            },
+            "siteTitle": "FitXClub | Gym · Fitness · Yoga in USA",
+            "siteDescription": "FitXClub USA — strength, cardio, CrossFit, yoga and personal training under one roof."
+          }
+        }
+      },
+      "TopBar": {
+        "variants": {
+          "FitXClubTopBar1": {
+            "address": {
+              "label": "123 Main, USA",
+              "icon": "MapPin"
+            },
+            "phone": {
+              "label": "+1 000000",
+              "href": "tel:+10000000",
+              "icon": "Phone"
+            },
+            "email": {
+              "label": "info@xyz.com",
+              "href": "mailto:info@xyz.com",
+              "icon": "Mail"
+            },
+            "followLabel": "Follow Us:",
+            "socials": [
+              {
+                "id": "1",
+                "label": "Instagram",
+                "href": "#",
+                "icon": "Instagram"
+              },
+              {
+                "id": "2",
+                "label": "Facebook",
+                "href": "#",
+                "icon": "Facebook"
+              },
+              {
+                "id": "3",
+                "label": "YouTube",
+                "href": "#",
+                "icon": "Youtube"
+              },
+              {
+                "id": "4",
+                "label": "WhatsApp",
+                "href": "#",
+                "icon": "Whatsapp"
+              }
+            ]
+          }
+        }
+      },
+      "Header": {
+        "variants": {
+          "FitXClubHeader1": {
+            "navItems": [
+              {
+                "id": "1",
+                "label": "Home",
+                "href": "#home"
+              },
+              {
+                "id": "2",
+                "label": "About",
+                "href": "#about"
+              },
+              {
+                "id": "3",
+                "label": "Gallery",
+                "href": "#gallery"
+              },
+              {
+                "id": "4",
+                "label": "Programs",
+                "href": "#programs"
+              },
+              {
+                "id": "5",
+                "label": "Why Choose Us",
+                "href": "#why"
+              },
+              {
+                "id": "6",
+                "label": "Testimonial",
+                "href": "#testimonial"
+              }
+            ],
+            "cta": {
+              "label": "Join Now",
+              "href": "#join"
+            }
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "FitXClubBanner1": {
+            "bgImage": "/images/hero-gym.jpg",
+            "image": {
+              "src": "/images/hero-athlete.webp",
+              "alt": "Athlete training with dumbbell"
+            },
+            "titlePrefix": "Transform Your",
+            "titleHighlight": "Fitness Journey",
+            "tags": [
+              {
+                "id": "1",
+                "label": "Train"
+              },
+              {
+                "id": "2",
+                "label": "Build Strength"
+              },
+              {
+                "id": "3",
+                "label": "Stay Healthy"
+              }
+            ],
+            "liveChip": {
+              "label": "Live classes"
+            },
+            "scrollCue": {
+              "label": "Scroll down",
+              "href": "#about"
+            }
+          }
+        }
+      },
+      "Marquee": {
+        "variants": {
+          "FitXClubMarquee1": {
+            "items": [
+              {
+                "id": "1",
+                "label": "Strength"
+              },
+              {
+                "id": "2",
+                "label": "Cardio"
+              },
+              {
+                "id": "3",
+                "label": "CrossFit"
+              },
+              {
+                "id": "4",
+                "label": "Yoga"
+              },
+              {
+                "id": "5",
+                "label": "Zumba"
+              },
+              {
+                "id": "6",
+                "label": "Boxing"
+              },
+              {
+                "id": "7",
+                "label": "HIIT"
+              },
+              {
+                "id": "8",
+                "label": "Personal Training"
+              }
+            ]
+          }
+        }
+      },
+      "AboutSection": {
+        "variants": {
+          "FitXClubAbout1": {
+            "badge": "About Us",
+            "titlePrefix": "A Modern Fitness",
+            "titleHighlight": "Community",
+            "images": {
+              "desktop": "/images/about-couple-lg.webp",
+              "mobile": "/images/about-couple-sm.webp",
+              "alt": "FitXClub fitness trainers"
+            },
+            "stats": {
+              "number": 2500,
+              "suffix": "+",
+              "label": "Happy members",
+              "icon": "Users"
+            },
+            "features": [
+              {
+                "id": "1",
+                "labelLine1": "Expert",
+                "labelLine2": "Trainers",
+                "icon": "Dumbbell"
+              },
+              {
+                "id": "2",
+                "labelLine1": "Supportive",
+                "labelLine2": "Community",
+                "icon": "Users"
+              },
+              {
+                "id": "3",
+                "labelLine1": "Fitness &",
+                "labelLine2": "Wellness",
+                "icon": "Flower2"
+              }
+            ],
+            "photos": [
+              {
+                "id": "1",
+                "src": "/images/about-gym-floor.webp",
+                "alt": "Strength training floor"
+              },
+              {
+                "id": "2",
+                "src": "/images/about-gym-cardio.webp",
+                "alt": "Cardio zone with treadmills"
+              }
+            ]
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "FitXClubGallery1": {
+            "badge": "Gallery",
+            "titlePrefix": "Inside",
+            "titleHighlight": "FitXClub",
+            "images": [
+              {
+                "id": "1",
+                "src": "/images/gallery-1.jpg",
+                "alt": "Gym photo 1"
+              },
+              {
+                "id": "2",
+                "src": "/images/gallery-2.jpg",
+                "alt": "Gym photo 2"
+              },
+              {
+                "id": "3",
+                "src": "/images/gallery-3.jpg",
+                "alt": "Gym photo 3"
+              },
+              {
+                "id": "4",
+                "src": "/images/gallery-4.jpg",
+                "alt": "Gym photo 4"
+              },
+              {
+                "id": "5",
+                "src": "/images/gallery-5.jpg",
+                "alt": "Gym photo 5"
+              },
+              {
+                "id": "6",
+                "src": "/images/gallery-6.jpg",
+                "alt": "Gym photo 6"
+              },
+              {
+                "id": "7",
+                "src": "/images/gallery-7.jpg",
+                "alt": "Gym photo 7"
+              },
+              {
+                "id": "8",
+                "src": "/images/gallery-8.jpg",
+                "alt": "Gym photo 8"
+              }
+            ]
+          }
+        }
+      },
+      "Programs": {
+        "variants": {
+          "FitXClubPrograms1": {
+            "badge": "Our Programs",
+            "titlePrefix": "Pick Your",
+            "titleHighlight": "Vibe",
+            "programs": [
+              {
+                "id": "1",
+                "title": "Strength",
+                "tag": "Muscle & Power",
+                "image": "/images/program-strength.jpg",
+                "href": "#join"
+              },
+              {
+                "id": "2",
+                "title": "Cardio",
+                "tag": "Burn & Endure",
+                "image": "/images/program-cardio.jpg",
+                "href": "#join"
+              },
+              {
+                "id": "3",
+                "title": "CrossFit",
+                "tag": "Functional HIIT",
+                "image": "/images/program-crossfit.jpg",
+                "href": "#join"
+              },
+              {
+                "id": "4",
+                "title": "Yoga",
+                "tag": "Flex & Breathe",
+                "image": "/images/program-yoga.jpg",
+                "href": "#join"
+              },
+              {
+                "id": "5",
+                "title": "Zumba",
+                "tag": "Dance it Out",
+                "image": "/images/program-zumba.jpg",
+                "href": "#join"
+              },
+              {
+                "id": "6",
+                "title": "Personal",
+                "tag": "1-on-1 Coaching",
+                "image": "/images/program-personal.jpg",
+                "href": "#join"
+              }
+            ]
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "FitXClubWhy1": {
+            "badge": "Why Choose Us",
+            "titlePrefix": "Built For",
+            "titleHighlight": "Results",
+            "features": [
+              {
+                "id": "1",
+                "label": "Pro Equipment",
+                "icon": "Dumbbell"
+              },
+              {
+                "id": "2",
+                "label": "Expert Coaches",
+                "icon": "Trophy"
+              },
+              {
+                "id": "3",
+                "label": "Diet Plans",
+                "icon": "Apple"
+              },
+              {
+                "id": "4",
+                "label": "Open 18 Hrs",
+                "icon": "Clock"
+              },
+              {
+                "id": "5",
+                "label": "Health Tracking",
+                "icon": "HeartPulse"
+              },
+              {
+                "id": "6",
+                "label": "Safe & Clean",
+                "icon": "ShieldCheck"
+              }
+            ],
+            "image": {
+              "src": "/images/why-athlete.jpg",
+              "alt": "Focused athlete"
+            },
+            "imageTitlePrefix": "No",
+            "imageTitleHighlight": "Excuses",
+            "rating": {
+              "value": "4.9★",
+              "label": "Member rating"
+            }
+          }
+        }
+      },
+      "Testimonial": {
+        "variants": {
+          "FitXClubTestimonial1": {
+            "badge": "Testimonial",
+            "titlePrefix": "Real",
+            "titleHighlight": "Stories",
+            "testimonials": [
+              {
+                "id": "1",
+                "name": "Riya Sharma",
+                "role": "Member · 2 yrs",
+                "quote": "Lost 14 kg and gained confidence. Best trainers ",
+                "avatar": "/images/avatar-riya.jpg",
+                "rating": 5
+              },
+              {
+                "id": "2",
+                "name": "Arjun Mehta",
+                "role": "Member · 1 yr",
+                "quote": "World-class equipment and an energy you can.",
+                "avatar": "/images/avatar-arjun.jpg",
+                "rating": 5
+              },
+              {
+                "id": "3",
+                "name": "Neha Verma",
+                "role": "Yoga Member",
+                "quote": "The yoga sessions changed my mornings completely.",
+                "avatar": "/images/avatar-neha.jpg",
+                "rating": 5
+              },
+              {
+                "id": "4",
+                "name": "Karan Singh",
+                "role": "CrossFit Member",
+                "quote": "Tough workouts, great community. I'm hooked.",
+                "avatar": "/images/avatar-karan.jpg",
+                "rating": 5
+              }
+            ]
+          }
+        }
+      },
+      "JoinSection": {
+        "variants": {
+          "FitXClubJoin1": {
+            "badge": "🎉 Limited offer",
+            "titlePrefix": "First Week",
+            "titleHighlight": "Is Free!",
+            "titleEmoji": "⚡",
+            "trainerImage": {
+              "src": "/images/join-trainer.jpg",
+              "alt": "Trainer"
+            },
+            "noteLine1": "Book now — a coach",
+            "noteLine2": "will call you in 24 hrs.",
+            "contacts": [
+              {
+                "id": "1",
+                "label": "123 Main, USA",
+                "href": "",
+                "icon": "MapPin"
+              },
+              {
+                "id": "2",
+                "label": "+1 000000",
+                "href": "tel:+1 0000000",
+                "icon": "Phone"
+              },
+              {
+                "id": "3",
+                "label": "info@xyz.com",
+                "href": "mailto:info@xyz.com",
+                "icon": "Mail"
+              }
+            ],
+            "form": {
+              "heading": "Grab your pass",
+              "namePlaceholder": "Full Name",
+              "phonePlaceholder": "Phone",
+              "emailPlaceholder": "Email",
+              "programPlaceholder": "Choose Program",
+              "programOptions": [
+                {
+                  "id": "1",
+                  "label": "Strength"
+                },
+                {
+                  "id": "2",
+                  "label": "Cardio"
+                },
+                {
+                  "id": "3",
+                  "label": "CrossFit"
+                },
+                {
+                  "id": "4",
+                  "label": "Yoga"
+                },
+                {
+                  "id": "5",
+                  "label": "Zumba"
+                },
+                {
+                  "id": "6",
+                  "label": "Personal Training"
+                }
+              ],
+              "submitLabel": "Book Free Trial",
+              "successTitle": "You're In!",
+              "successText": "See you at the gym 💪"
+            }
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "FitXClubFooter1": {
+            "cta": {
+              "eyebrow": "Ready to start?",
+              "titleLine1": "Your Fitness Journey",
+              "titleLine2": "Starts Today",
+              "primaryBtn": {
+                "label": "Join Now",
+                "href": "#join"
+              },
+              "secondaryBtn": {
+                "label": "Call Now",
+                "href": "tel:+1 00000000",
+                "icon": "Phone"
+              }
+            },
+            "aboutText": "Train hard. Have fun. Stay strong. Noida's home for gym, fitness & yoga.",
+            "quickLinksHeading": "Quick Links",
+            "quickLinks": [
+              {
+                "id": "1",
+                "label": "Home",
+                "href": "#home"
+              },
+              {
+                "id": "2",
+                "label": "About",
+                "href": "#about"
+              },
+              {
+                "id": "3",
+                "label": "Gallery",
+                "href": "#gallery"
+              },
+              {
+                "id": "4",
+                "label": "Programs",
+                "href": "#programs"
+              },
+              {
+                "id": "5",
+                "label": "Why Choose Us",
+                "href": "#why"
+              },
+              {
+                "id": "6",
+                "label": "Testimonial",
+                "href": "#testimonial"
+              }
+            ],
+            "programsHeading": "Programs",
+            "programLinks": [
+              {
+                "id": "1",
+                "label": "Strength",
+                "href": "#programs"
+              },
+              {
+                "id": "2",
+                "label": "Cardio",
+                "href": "#programs"
+              },
+              {
+                "id": "3",
+                "label": "CrossFit",
+                "href": "#programs"
+              },
+              {
+                "id": "4",
+                "label": "Yoga",
+                "href": "#programs"
+              },
+              {
+                "id": "5",
+                "label": "Zumba",
+                "href": "#programs"
+              },
+              {
+                "id": "6",
+                "label": "Personal",
+                "href": "#programs"
+              }
+            ],
+            "contactHeading": "Get in Touch",
+            "contacts": [
+              {
+                "id": "1",
+                "label": "Call us",
+                "value": "+1 000000",
+                "href": "tel:+1000000",
+                "icon": "Phone"
+              },
+              {
+                "id": "2",
+                "label": "Email",
+                "value": "info@xyz.com",
+                "href": "mailto:info@xyz.com",
+                "icon": "Mail"
+              },
+              {
+                "id": "3",
+                "label": "Visit",
+                "value": "123 Main, USA",
+                "href": "#join",
+                "icon": "MapPin"
+              }
+            ],
+            "bigText": "FITXCLUB",
+            "copyright": "FitXClub. All rights reserved.Powred by Lestow.",
+            "madeWithPrefix": "Made with",
+            "madeWithSuffix": "in USA",
+            "backToTop": {
+              "label": "Back to top",
+              "href": "#home"
+            }
+          }
+        }
+      }
+    }
+  }
+}

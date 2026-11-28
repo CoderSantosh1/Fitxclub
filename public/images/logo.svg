@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 60" width="260" height="60">
+  <g transform="translate(2 8) scale(1.1)">
+    <path d="M2 4h14l8 11 8-11h14L31 20l15 16H32l-8-10-8 10H2l15-16Z" fill="#ff1f2d"/>
+    <path d="M24 15 32 4h14L31 20Z" fill="#a30a14"/>
+  </g>
+  <text x="66" y="34" font-family="Montserrat, 'Arial Black', Arial, sans-serif" font-size="30" font-weight="800" fill="#ffffff" letter-spacing="-0.5">FitX<tspan fill="#ff1f2d">Club</tspan></text>
+  <text x="67" y="52" font-family="Poppins, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#ffffff" fill-opacity="0.7" letter-spacing="2.6">GYM · FITNESS · YOGA</text>
+</svg>
