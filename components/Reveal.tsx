@@ -60,7 +60,7 @@ export function SectionTitle({
   return (
     <Reveal className={center ? "text-center" : ""}>
       <span className="inline-flex items-center gap-2 rounded-full bg-brand/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.25em] text-brand">
-        <span className="h-1.5 w-1.5 rounded-full bg-brand" /> {kicker}
+        <span className="" /> {kicker}
       </span>
       <h2 className={`mt-5 font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold italic leading-[1.02] tracking-tight ${light ? "text-white" : "text-ink"}`}>
         {title}{" "}
