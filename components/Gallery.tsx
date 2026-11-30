@@ -38,7 +38,7 @@ export default function Gallery() {
   }, [open]);
 
   return (
-    <section id="gallery" className="relative overflow-hidden bg-blush py-20 sm:py-28">
+    <section id="gallery" className="relative overflow-hidden bg-blush py-10 sm:py-14">
       <div className="pointer-events-none absolute inset-0 bg-dots opacity-60" />
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6">
         <SectionTitle kicker={gallery.badge} title={gallery.titlePrefix} accent={gallery.titleHighlight} />

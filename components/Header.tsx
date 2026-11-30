@@ -9,6 +9,8 @@ import { site } from "@/data";
 const { navbar: header, topBar } = site;
 
 const NAV = header.navItems;
+// Sections the header tracks while scrolling: every nav link + the Join section (owned by the "Join Now" button).
+const TRACKED = [...NAV.map((n) => n.href), header.cta.href];
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -16,20 +18,33 @@ export default function Header() {
   const [active, setActive] = useState("#home");
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
+    // Active = the last tracked section whose top has passed a line 45% down the screen.
+    // Gaps between sections (e.g. the marquee) keep the previous one; once the line is below
+    // the last section (i.e. inside the footer) nothing is active.
+    const updateActive = () => {
+      const line = window.innerHeight * 0.45;
+      let current = "";
+      let lastBottom = -Infinity;
+      for (const href of TRACKED) {
+        const el = document.querySelector(href);
+        if (!el) continue;
+        const r = el.getBoundingClientRect();
+        if (r.top <= line) current = href;
+        lastBottom = r.bottom;
+      }
+      if (lastBottom <= line) current = "";
+      setActive(current || (window.scrollY < 50 ? "#home" : ""));
+    };
+    const onScroll = () => {
+      setScrolled(window.scrollY > 40);
+      updateActive();
+    };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    const io = new IntersectionObserver(
-      (entries) => entries.forEach((e) => e.isIntersecting && setActive("#" + e.target.id)),
-      { rootMargin: "-45% 0px -50% 0px" }
-    );
-    NAV.forEach((n) => {
-      const el = document.querySelector(n.href);
-      if (el) io.observe(el);
-    });
+    window.addEventListener("resize", updateActive);
     return () => {
       window.removeEventListener("scroll", onScroll);
-      io.disconnect();
+      window.removeEventListener("resize", updateActive);
     };
   }, []);
 
@@ -87,6 +102,7 @@ export default function Header() {
                 )}
                 <a
                   href={n.href}
+                  aria-current={active === n.href ? "location" : undefined}
                   className={`relative block whitespace-nowrap rounded-full px-4 py-2 text-[15px] font-semibold transition ${
                     active === n.href ? "text-white" : "text-ink hover:text-brand"
                   }`}
@@ -99,7 +115,10 @@ export default function Header() {
           <div className="flex items-center gap-3">
             <a
               href={header.cta.href}
-              className="group relative hidden sm:inline-flex whitespace-nowrap items-center gap-2 overflow-hidden rounded-full bg-brand px-6 py-3 font-semibold text-white red-glow transition hover:bg-brand-dark hover:-translate-y-0.5"
+              aria-current={active === header.cta.href ? "location" : undefined}
+              className={`group relative hidden sm:inline-flex whitespace-nowrap items-center gap-2 overflow-hidden rounded-full px-6 py-3 font-semibold text-white red-glow transition hover:bg-brand-dark hover:-translate-y-0.5 ${
+                active === header.cta.href ? "bg-brand-dark ring-4 ring-brand/30 ring-offset-2 ring-offset-white" : "bg-brand"
+              }`}
             >
               <span className="absolute inset-y-0 left-0 w-1/3 bg-white/25 animate-shine" />
               {header.cta.label} <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
@@ -161,7 +180,10 @@ export default function Header() {
               <a
                 href={header.cta.href}
                 onClick={() => setOpen(false)}
-                className="mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-brand py-3.5 font-semibold text-white red-glow"
+                aria-current={active === header.cta.href ? "location" : undefined}
+                className={`mt-6 inline-flex items-center justify-center gap-2 rounded-full py-3.5 font-semibold text-white red-glow ${
+                  active === header.cta.href ? "bg-brand-dark ring-4 ring-brand/30 ring-offset-2 ring-offset-cream" : "bg-brand"
+                }`}
               >
                 {header.cta.label} <ArrowRight className="h-4 w-4" />
               </a>
