@@ -47,11 +47,11 @@ export default function About() {
     <section
       id="about"
       ref={ref}
-      className="relative w-full overflow-hidden bg-white py-12 sm:py-16 lg:py-0"
+      className="relative w-full overflow-hidden bg-white py-10 sm:py-14 lg:py-[clamp(24px,3vw,64px)]"
     >
-      {/* Top Right Red Decorative Curve - Desktop Only */}
+      {/* Top Right Red Decorative Curve */}
       <svg
-        className="pointer-events-none absolute -right-5 -top-12 z-0 hidden h-32 w-[25%] xl:block"
+        className="pointer-events-none absolute -right-5 -top-12 z-0 hidden h-[clamp(90px,9vw,160px)] w-[25%] xl:block"
         viewBox="0 0 600 160"
         preserveAspectRatio="none"
         aria-hidden
@@ -69,8 +69,8 @@ export default function About() {
         />
       </svg>
 
-      {/* Main Full Width Layout */}
-      <div className="relative z-10 mx-auto grid w-full grid-cols-1 items-center lg:grid-cols-2">
+      {/* Main Layout */}
+      <div className="relative z-10 mx-auto grid w-full max-w-[2200px] grid-cols-1 items-center lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)]">
 
         {/* LEFT SIDE - Main Fitness Image */}
         <motion.div
@@ -78,7 +78,7 @@ export default function About() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, amount: 0.2 }}
-          className="relative w-full"
+          className="relative w-full min-w-0"
         >
           <motion.div
             variants={{
@@ -95,17 +95,19 @@ export default function About() {
                 },
               },
             }}
-            className="relative mx-auto aspect-[905/887] w-full max-w-[850px] lg:max-w-none [mask-image:linear-gradient(to_bottom,transparent,#000_9%,#000_86%,transparent)]"
+            className="relative mx-auto aspect-[905/887] w-full max-w-[1000px] [mask-image:linear-gradient(to_bottom,transparent,#000_9%,#000_86%,transparent)]"
           >
-            {/* Desktop: transparent background, keeps the red frame lines */}
+            {/* Desktop Image */}
             <Image
               src={about.images.desktop}
               alt={about.images.alt}
               fill
-              sizes="50vw"
+              priority
+              sizes="(max-width:1024px) 100vw, 50vw"
               className="hidden object-contain object-center lg:block"
             />
-            {/* Mobile/tablet: transparent background, red frame lines removed */}
+
+            {/* Mobile / Tablet Image */}
             <Image
               src={about.images.mobile}
               alt={about.images.alt}
@@ -128,17 +130,23 @@ export default function About() {
             }}
             className="absolute bottom-[7%] left-[5%] z-20 sm:bottom-[8%] sm:left-[10%]"
           >
-            <div className="animate-float flex items-center gap-3 rounded-2xl bg-white/95 px-4 py-3 shadow-[0_20px_40px_-15px_rgba(17,17,20,0.3)] backdrop-blur-md sm:px-5 sm:py-4">
-              <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-brand text-white sm:h-12 sm:w-12">
-                <Icon name={about.stats.icon} className="h-5 w-5 sm:h-6 sm:w-6" />
+            <div className="animate-float flex items-center gap-[clamp(10px,1vw,18px)] rounded-2xl bg-white/95 px-[clamp(12px,1.3vw,24px)] py-[clamp(10px,1vw,18px)] shadow-[0_20px_40px_-15px_rgba(17,17,20,0.3)] backdrop-blur-md">
+              <span className="grid h-[clamp(40px,3.5vw,60px)] w-[clamp(40px,3.5vw,60px)] shrink-0 place-items-center rounded-xl bg-brand text-white">
+                <Icon
+                  name={about.stats.icon}
+                  className="h-[clamp(19px,1.5vw,26px)] w-[clamp(19px,1.5vw,26px)]"
+                />
               </span>
 
               <div>
-                <div className="font-display text-xl font-extrabold italic leading-none text-ink sm:text-2xl">
-                  <Counter to={about.stats.number} suffix={about.stats.suffix} />
+                <div className="font-display text-[clamp(18px,1.5vw,28px)] font-extrabold italic leading-none text-ink">
+                  <Counter
+                    to={about.stats.number}
+                    suffix={about.stats.suffix}
+                  />
                 </div>
 
-                <p className="mt-1 text-[11px] font-medium text-muted sm:text-sm">
+                <p className="mt-1 text-[clamp(10px,0.85vw,15px)] font-medium text-muted">
                   {about.stats.label}
                 </p>
               </div>
@@ -147,7 +155,7 @@ export default function About() {
         </motion.div>
 
         {/* RIGHT SIDE - About Content */}
-        <div className="relative min-w-0 px-4 pt-10 sm:px-8 sm:pt-12 lg:px-[5%] lg:py-16 xl:px-[6%]">
+        <div className="relative min-w-0 px-4 pt-8 sm:px-8 sm:pt-10 lg:px-[clamp(28px,4.5vw,100px)] lg:py-[clamp(20px,3vw,65px)]">
 
           {/* About Label */}
           <motion.div
@@ -165,7 +173,7 @@ export default function About() {
               className="h-7 w-2.5 origin-bottom skew-x-[-20deg] rounded-sm bg-brand sm:h-8"
             />
 
-            <span className="font-display text-base font-bold uppercase tracking-wide text-ink sm:text-lg">
+            <span className="font-display text-[clamp(14px,1.15vw,21px)] font-bold uppercase tracking-wide text-ink">
               {about.badge}
             </span>
           </motion.div>
@@ -175,7 +183,7 @@ export default function About() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, amount: 0.3 }}
-            className="mt-5 font-display text-[36px] font-bold italic leading-[1.02] tracking-tight sm:text-5xl xl:text-[64px]"
+            className="mt-[clamp(16px,1.5vw,30px)] font-display text-[clamp(32px,3.4vw,72px)] font-bold italic leading-[1.02] tracking-tight"
           >
             <span className="block overflow-hidden pb-1">
               <motion.span
@@ -218,7 +226,7 @@ export default function About() {
           {/* Red Heading Underline */}
           <svg
             viewBox="0 0 400 24"
-            className="-mt-1 ml-[18%] h-5 w-[55%] sm:h-6"
+            className="-mt-1 ml-[18%] h-[clamp(16px,1.5vw,26px)] w-[55%]"
             aria-hidden
           >
             <motion.path
@@ -238,7 +246,7 @@ export default function About() {
           </svg>
 
           {/* Feature Cards */}
-          <div className="mt-9 grid grid-cols-3 items-stretch gap-2 sm:mt-12 sm:gap-3 lg:gap-2 xl:gap-4">
+          <div className="mt-[clamp(22px,2.2vw,45px)] grid grid-cols-3 items-stretch gap-[clamp(7px,0.8vw,18px)]">
             {FEATURES.map((f, i) => (
               <motion.div
                 key={f.id}
@@ -248,17 +256,17 @@ export default function About() {
                 whileInView="show"
                 viewport={{ once: true }}
                 whileHover={{ y: -8 }}
-                className="group flex min-w-0 flex-col items-center justify-center rounded-[1.5rem] bg-gradient-to-b from-white to-[#f8f8fa] px-1.5 py-5 text-center shadow-[0_16px_35px_-18px_rgba(17,17,20,0.25)] ring-1 ring-black/[0.05] transition-all duration-300 hover:shadow-[0_22px_40px_-18px_rgba(255,31,45,0.3)] sm:rounded-[2rem] sm:px-3 sm:py-7 xl:py-8"
+                className="group flex min-w-0 flex-col items-center justify-center rounded-[clamp(16px,1.5vw,30px)] bg-gradient-to-b from-white to-[#f8f8fa] px-1.5 py-[clamp(16px,2vw,38px)] text-center shadow-[0_16px_35px_-18px_rgba(17,17,20,0.25)] ring-1 ring-black/[0.05] transition-all duration-300 hover:shadow-[0_22px_40px_-18px_rgba(255,31,45,0.3)] sm:px-3"
               >
-                <span className="grid h-14 w-14 place-items-center rounded-2xl bg-brand/10 text-brand transition-all duration-500 group-hover:rotate-[-8deg] group-hover:scale-110 group-hover:bg-brand group-hover:text-white sm:h-[76px] sm:w-[76px] sm:rounded-[1.4rem] xl:h-24 xl:w-24">
+                <span className="grid h-[clamp(44px,5vw,100px)] w-[clamp(44px,5vw,100px)] place-items-center rounded-[clamp(12px,1.2vw,24px)] bg-brand/10 text-brand transition-all duration-500 group-hover:rotate-[-8deg] group-hover:scale-110 group-hover:bg-brand group-hover:text-white">
                   <Icon
                     name={f.icon}
-                    className="h-7 w-7 sm:h-9 sm:w-9 xl:h-11 xl:w-11"
+                    className="h-[clamp(23px,2.3vw,48px)] w-[clamp(23px,2.3vw,48px)]"
                     strokeWidth={1.8}
                   />
                 </span>
 
-                <span className="mt-4 whitespace-pre-line font-display text-[11px] font-bold leading-tight text-ink sm:text-base xl:text-xl">
+                <span className="mt-[clamp(10px,1.1vw,22px)] whitespace-pre-line font-display text-[clamp(10px,0.95vw,20px)] font-bold leading-tight text-ink">
                   {f.labelLine1}
                   {"\n"}
                   {f.labelLine2}
@@ -268,7 +276,7 @@ export default function About() {
           </div>
 
           {/* Gym Gallery */}
-          <div className="mt-8 grid grid-cols-2 gap-4 sm:mt-10 sm:gap-5 xl:mt-12">
+          <div className="mt-[clamp(22px,2vw,45px)] grid grid-cols-2 gap-[clamp(12px,1.2vw,24px)]">
             {PHOTOS.map((p, i) => (
               <motion.div
                 key={p.id}
@@ -293,7 +301,7 @@ export default function About() {
               >
                 {/* Red Background Accent */}
                 <div
-                  className={`absolute inset-0 rounded-[1.3rem] bg-brand sm:rounded-[1.7rem] ${
+                  className={`absolute inset-0 rounded-[clamp(16px,1.5vw,30px)] bg-brand ${
                     i === 0
                       ? "-translate-x-2 -translate-y-1"
                       : "translate-x-2 translate-y-1"
@@ -301,7 +309,7 @@ export default function About() {
                 />
 
                 {/* Gallery Image */}
-                <div className="relative aspect-[16/10] overflow-hidden rounded-[1.3rem] shadow-lg [clip-path:polygon(8%_0,100%_0,92%_100%,0_100%)] sm:rounded-[1.7rem]">
+                <div className="relative aspect-[16/10] overflow-hidden rounded-[clamp(16px,1.5vw,30px)] shadow-lg [clip-path:polygon(8%_0,100%_0,92%_100%,0_100%)]">
                   <Image
                     src={p.src}
                     alt={p.alt}

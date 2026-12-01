@@ -42,25 +42,25 @@
               {
                 "id": "1",
                 "label": "Instagram",
-                "href": "#",
+                "href": "https://www.instagram.com/",
                 "icon": "Instagram"
               },
               {
                 "id": "2",
                 "label": "Facebook",
-                "href": "#",
+                "href": "https://www.facebook.com/",
                 "icon": "Facebook"
               },
               {
                 "id": "3",
                 "label": "YouTube",
-                "href": "#",
+                "href": "https://www.youtube.com/",
                 "icon": "Youtube"
               },
               {
                 "id": "4",
                 "label": "WhatsApp",
-                "href": "#",
+                "href": "https://wa.me/10000000",
                 "icon": "Whatsapp"
               }
             ]
